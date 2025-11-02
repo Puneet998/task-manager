@@ -24,3 +24,12 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+body::selection{
+  background-color: rgb(153, 0, 255);
+  color: #ededed;
+}
+
+button{
+  cursor: pointer;
+}
