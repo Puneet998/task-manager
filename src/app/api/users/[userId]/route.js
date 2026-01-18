@@ -32,7 +32,7 @@ export async function DELETE(request,{params} ){
              })
 
     }catch(error){
-        console.log("Error deleting user:", error.message);
+        // console.log("Error deleting user:", error.message);
         return NextResponse.json({ message: "Error deleting user", error: error.message },
             { status: false, }
         )
@@ -44,11 +44,11 @@ export async function PUT(request,{params}) {
     // const resolvedUserId = await  params;
     const {userId} =await params;
     const {name, password, about, profileURL} = await request.json()
-    console.log(name, password, about, profileURL);
+    // console.log(name, password, about, profileURL);
     try{
      await connectDb();
     const updatedUser=await User.findByIdAndUpdate(userId,{$set:{name,password,about,profileURL}})
-    console.log(updatedUser)
+    // console.log(updatedUser)
 
     if (!updatedUser) {
       return NextResponse.json({

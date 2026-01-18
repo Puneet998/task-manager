@@ -13,7 +13,7 @@ export async function GET(request) {
         const tasks = await Task.find();
         return NextResponse.json(tasks)
     } catch (error) {
-        console.log(error)
+        // console.log(error)
         return getResponseMessage("Error in getting Data !!!",404,false);
     }
 }
@@ -25,7 +25,7 @@ export async function POST(request) {
 //   fetching login auth cookies
         const authToken = await request.cookies.get("authToken")?.value
         const data = jwt.verify(authToken,process.env.JWT_KEY);
-        console.log(data._id)
+        // console.log(data._id)
 
     try {
         await connectDb();
@@ -38,7 +38,7 @@ export async function POST(request) {
             status: 201,
         })
     } catch (error) {
-        console.log(error)
+        // console.log(error)
         return getResponseMessage("Failed to create Task !!",500,false)
     }
 }

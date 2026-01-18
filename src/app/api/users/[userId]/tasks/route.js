@@ -12,10 +12,10 @@ export async function GET(request , {params}){
            const tasks = await Task.find({
             userId:userId
            })
-           console.log("t",tasks)
+        //    console.log("t",tasks)
            return NextResponse.json(tasks);
     } catch (error) {
-        console.log(error);
+        // console.log(error);
          return getResponseMessage("error in finding task",500, false)
     }
 }

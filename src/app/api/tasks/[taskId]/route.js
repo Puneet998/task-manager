@@ -40,7 +40,7 @@ export async function PUT(request, { params }) {
                 const updatedTask = await task.save();
                 return NextResponse.json(updatedTask);
         } catch (error) {
-                console.log(error)
+                // console.log(error)
                 return getResponseMessage("Error in updating task", 500, false)
         }
 }
@@ -56,7 +56,7 @@ export async function DELETE(request, { params }) {
 
                   return getResponseMessage("Task Deleted !!",200,true)
        } catch (error) {
-                  console.log(error)
+                //   console.log(error)
                   return getResponseMessage("Error in deleting task",500,false)
        }
 }

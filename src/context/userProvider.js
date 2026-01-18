@@ -13,11 +13,11 @@ useEffect(()=>{
     async function load(params) {
         try {
          const logUser =  await currentUser();
-         console.log("logUser",logUser)
+        //  console.log("logUser",logUser)
          setUser({...logUser})
 
       } catch (error) {
-          console.log(error)
+        //   console.log(error)
           // toast.error("error in loading current user",{
           //   position:"top-center"
           // })

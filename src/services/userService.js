@@ -27,7 +27,7 @@ export async function logout(){
 // get the all task of the one logged user
 export async function getTasksOfUser(userId){
        const result = await httpAxios.get(`/api/users/${userId}/tasks`).then(response=> response.data)
-       console.log("r",result)
+       // console.log("r",result)
        return result
 }
 // get the all task of the one logged user

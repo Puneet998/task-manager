@@ -1,6 +1,6 @@
 'use client'
 export default function Info(){
-    console.log("this is component")
+    // console.log("this is component")
     return (
         <div>
         <h1>this is info component</h1>

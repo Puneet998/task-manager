@@ -22,11 +22,11 @@ const AddTask = () => {
 
   const handleAddTask=async (event)=>{
             event.preventDefault();
-            console.log(task)
+            // console.log(task)
 
             try {
                 const result =await addTask(task);
-                console.log(result)
+                // console.log(result)
                 toast.success("Your task is added",{
                   position:"top-center"
                 })
@@ -36,7 +36,7 @@ const AddTask = () => {
               status: "none",
             })
             } catch (error) {
-                console.log(error)
+                // console.log(error)
                 toast.error("Task not added !!",{
                   position:"top-center"
                 })

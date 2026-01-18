@@ -14,9 +14,9 @@ const ShowTask = () => {
         try {
             const tasks = await getTasksOfUser(userId)
             setTasks([...tasks].reverse())
-            console.log("tasks of list", tasks)
+            // console.log("tasks of list", tasks)
         } catch (error) {
-            console.log(error)
+            // console.log(error)
         }
     }
     useEffect(() => {
@@ -30,8 +30,8 @@ const ShowTask = () => {
             try {
                    
                 const result = await deleteTask(tasksId)
-                console.log(result)
-                console.log("tasks",tasks)
+                // console.log(result)
+                // console.log("tasks",tasks)
                 const newTasks = tasks.filter(item => item._id!=tasksId)
                 setTasks(newTasks)
 
@@ -42,7 +42,7 @@ const ShowTask = () => {
 
                 
             } catch (error) {
-                console.log(error)
+                // console.log(error)
                 toast.error("Error in deleting tasks !!",{
                     position:"top-center"
                 })

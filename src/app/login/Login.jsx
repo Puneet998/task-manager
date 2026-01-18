@@ -19,7 +19,7 @@ const Login = () => {
 
   const loginFormSubmitted = async(event)=>{
     event.preventDefault();
-    console.log(loginData)
+    // console.log(loginData)
     if(loginData.email.trim() === "" || loginData.password.trim()===""){
          toast.info("Invalid Data",{
           position:"top-center"
@@ -39,7 +39,7 @@ const Login = () => {
       // setLoginData({email:"",password:""})
 // redirect
     } catch (error) {
-      console.log(error)
+      // console.log(error)
       toast.error(error.response.data.message,{
         position:"top-center"
       })

@@ -61,7 +61,7 @@ export async function POST(request) {
         email: user.email,
       },
       process.env.JWT_KEY,
-      { expiresIn: "1h" } // token expiry
+      { expiresIn: "1d" } // token expiry
     );
 
     // Create response with cookie
@@ -78,8 +78,8 @@ export async function POST(request) {
       path: "/",
     });
 
-    console.log("User:", user);
-    console.log("Token:", token);
+    // console.log("User:", user);
+    // console.log("Token:", token);
 
     return response;
   } catch (error) {

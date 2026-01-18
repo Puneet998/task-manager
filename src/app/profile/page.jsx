@@ -9,7 +9,7 @@ const page = () => {
     useEffect(() => {
         axios.get('http://localhost:3000/api/users/68f8da331ecae9f13aec147e')
             .then(response => {
-                console.log(response.data);
+                // console.log(response.data);
                 setUser(response.data);
             });
     }, []);

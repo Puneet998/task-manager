@@ -14,11 +14,11 @@ const CustomNavbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const context = useContext(UserContext);
-  console.log(context)
+  // console.log(context)
 
   async function doLogout(){
       try {
-        console.log("logout click hua")
+        // console.log("logout click hua")
         const result = await logout()
         console.log("result",result);
         context.setUser(undefined)
@@ -27,7 +27,7 @@ const CustomNavbar = () => {
         })
         router.push("/login")
       } catch (error) {
-        console.log(error)
+        // console.log(error)
         toast.error("Logout error !!",{
           position:"top-center"
         })

@@ -18,7 +18,7 @@ const Signup = () => {
 
     const doSignup = async (event)=>{
            event.preventDefault();
-           console.log(data)
+        //    console.log(data)
            if(data.name.trim()==='' || data.name == null){
             toast.warning("Name is required !!",{
                 position:"top-center"
@@ -46,7 +46,7 @@ const Signup = () => {
 
             try {
                 const result = await signUp(data)
-                console.log(result)
+                // console.log(result)
                 toast.success("user is register !!!",{
                     position:"top-center"
                 })
@@ -61,7 +61,7 @@ const Signup = () => {
                         })
             } catch (error) {
                 console.log(error);
-                toast.error("Signup error !!! " + error.response.data.message,{
+                toast.error("Signup error" + error.response.data.message,{
                     position:"top-center"
                 })
             }

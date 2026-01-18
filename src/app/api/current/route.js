@@ -45,7 +45,7 @@ export async function GET(request) {
     // ✅ Verify token safely
     const data = jwt.verify(authToken, process.env.JWT_KEY);
 
-    console.log(data)
+    // console.log(data)
 
     if (!data || !data._id) {
       const response = NextResponse.redirect(new URL("/login", request.url));
@@ -67,7 +67,7 @@ export async function GET(request) {
  );
   } 
   catch (error) {
-    console.error("❌ Token verification failed:", error.message);
+    // console.error("❌ Token verification failed:", error.message);
     const response = NextResponse.redirect(new URL("/login", request.url));
     response.cookies.delete("authToken");
     return response;
